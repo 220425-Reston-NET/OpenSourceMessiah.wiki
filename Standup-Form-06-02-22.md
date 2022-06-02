@@ -5,7 +5,7 @@ Work on API functionality
 
 What are going to do today?
 
-Continue to work on my API function and get it to work.
+Working on making AWS work
 
 What problems/blockers they had?
 
@@ -29,7 +29,7 @@ none
 
 
 
-## Joshua Ballard
+## Joshua Ballard | Same as Yesterday |
 What is done yesterday
 Finishing putting API into program
 
