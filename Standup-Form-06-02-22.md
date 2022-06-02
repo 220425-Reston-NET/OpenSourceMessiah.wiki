@@ -15,19 +15,22 @@ Escalation None
 
 ## Claritza Munoz
 
-What is done yesterday
-started setting up API
+What is done yesterday?
 
-What they are going to do today
-work on replenishing inventory
+Continued working on API & SQL tables
 
-What problems/blockers they had
+What they are going to do today?
+
+continue working on SQL tables
+work on unit testing
+
+What problems/blockers they had?
+
 none
 
 Escalation
+
 none
-
-
 
 ## Joshua Ballard | Same as Yesterday |
 What is done yesterday
